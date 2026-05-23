@@ -1,2 +1,6 @@
 # python
-codes from starting
+#codes from starting
+
+
+
+print("hello worlkd")
